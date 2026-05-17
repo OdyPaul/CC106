@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Registrar Queue",
+    "slug": "registrar-queue-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.local.registrarqueue"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}

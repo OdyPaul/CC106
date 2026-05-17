@@ -1,0 +1,13 @@
+{
+  "name": "registrar-queue-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local MERN + Expo registrar queue management system",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix admin-web && npm install --prefix mobile-expo",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:admin": "npm run dev --prefix admin-web",
+    "dev:mobile": "npm run start --prefix mobile-expo"
+  }
+}
+
